@@ -1,0 +1,84 @@
+/* ===== Reset Básico ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    min-height: 100vh;
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.contenedor {
+    max-width: 1280px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.encabezado {
+    background-color: #f00404;
+    padding: 1rem;
+    width: 100%;
+    height: 200px;
+}
+
+.contenido {
+    width: 100%;
+}
+
+.columna-principal {
+    width: 70%;
+}
+
+.caja {
+    background-color: #fac403;
+    padding: 1rem;
+    width: 100%;
+    height: 200px;
+}
+
+.barra-lateral {
+    background-color: #07fb79;
+    padding: 1rem;
+    width: 30%;
+}
+
+.pie-de-pagina {
+    background-color: #08d4ea;
+    padding: 1rem;
+    width: 100%;
+    height: 200px;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
