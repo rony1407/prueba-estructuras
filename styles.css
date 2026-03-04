@@ -4,7 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    transition: all 2s ease;
+    transition: all 1s ease;
 }
 
 html {
@@ -45,8 +45,12 @@ a {
 
 .contenido {
     width: 100%;
-    position: relative;
-    margin-bottom: 200px;
+}
+
+.contenido::after {
+    content: "";
+    display: block;
+    clear: both;
 }
 
 .columna-principal {
@@ -64,28 +68,24 @@ a {
     background-color: #aaffd2;
     padding: 1rem;
     width: 100%;
-    display: none;
 }
 
 .pie-de-pagina {
     background-color: #08d4ea;
     padding: 1rem;
-    width: 1280px;
+    width: 100%;
     height: 200px;
-    position: fixed;
-    bottom: 0;
 }
 
 
 @media (min-width: 768px) {
 
     /*tablets*/
-    .contenido aside {
-        position: absolute;
-        top: 0;
-        right: 0;
-        height: 100%;
+    .columna-principal {
+        float: left;
+        width: 70%;
     }
+
 
     .caja {
         background-color: #0008ff;
@@ -96,12 +96,9 @@ a {
 
     .barra-lateral {
         background-color: #00ff0d;
+        float: right;
         width: 30%;
-        display: block;
-    }
-
-    .columna-principal {
-        width: 70%;
+        height: 600px;
     }
 
     .encabezado {
