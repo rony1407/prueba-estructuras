@@ -4,6 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: all 2s ease;
 }
 
 html {
@@ -12,7 +13,7 @@ html {
 
 body {
     min-height: 100vh;
-    font-family: sans-serif;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
     line-height: 1.5;
 }
 
@@ -35,6 +36,8 @@ a {
 
 .encabezado {
     background-color: #f00404;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffffff;
     padding: 1rem;
     width: 100%;
     height: 200px;
@@ -42,10 +45,12 @@ a {
 
 .contenido {
     width: 100%;
+    position: relative;
+    margin-bottom: 200px;
 }
 
 .columna-principal {
-    width: 70%;
+    width: 100%;
 }
 
 .caja {
@@ -56,29 +61,101 @@ a {
 }
 
 .barra-lateral {
-    background-color: #07fb79;
+    background-color: #aaffd2;
     padding: 1rem;
-    width: 30%;
+    width: 100%;
+    display: none;
 }
 
 .pie-de-pagina {
     background-color: #08d4ea;
     padding: 1rem;
-    width: 100%;
+    width: 1280px;
     height: 200px;
+    position: fixed;
+    bottom: 0;
 }
+
+
+@media (min-width: 768px) {
+
+    /*tablets*/
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+    .caja {
+        background-color: #0008ff;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+    }
+
+    .barra-lateral {
+        background-color: #00ff0d;
+        width: 30%;
+        display: block;
+    }
+
+    .columna-principal {
+        width: 70%;
+    }
+
+    .encabezado {
+        background-color: #ecf004;
+    }
+
+    .pie-de-pagina {
+        background-color: #ea08c8;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    /*laptops*/
+    .caja {
+        background-color: #c9d700;
+    }
+
+    .barra-lateral {
+        background-color: #c500d3;
+    }
+
+    .encabezado {
+        background-color: #5fffef;
+    }
+
+    .pie-de-pagina {
+        background-color: #ea0808;
+    }
+}
+
+@media (min-width: 1440px) {
+
+    /*Desktop*/
+
+    .caja {
+        background-color: #d70000;
+    }
+
+    .barra-lateral {
+        background-color: #002ed3;
+    }
+
+    .encabezado {
+        background-color: #ff26db;
+    }
+
+    .pie-de-pagina {
+        background-color: #ffacac;
+    }
+}
+
 
 ul,
 ol {
     list-style: none;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-size: inherit;
-    font-weight: inherit;
 }
