@@ -45,16 +45,12 @@ a {
 
 .contenido {
     width: 100%;
-}
-
-.contenido::after {
-    content: "";
-    display: block;
-    clear: both;
+    font-size: 0;
 }
 
 .columna-principal {
     width: 100%;
+    font-size: 1rem;
 }
 
 .caja {
@@ -68,6 +64,7 @@ a {
     background-color: #aaffd2;
     padding: 1rem;
     width: 100%;
+    font-size: 1rem;
 }
 
 .pie-de-pagina {
@@ -82,7 +79,8 @@ a {
 
     /*tablets*/
     .columna-principal {
-        float: left;
+        display: inline-block;
+        vertical-align: top;
         width: 70%;
     }
 
@@ -96,7 +94,8 @@ a {
 
     .barra-lateral {
         background-color: #00ff0d;
-        float: right;
+        display: inline-block;
+        vertical-align: top;
         width: 30%;
         height: 600px;
     }
