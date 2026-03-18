@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Práctica de Maquetación CSS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flexboxgrid/6.3.1/flexboxgrid.min.css"
+        type="text/css">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="contenedor">
 
@@ -15,10 +19,10 @@
         </header>
 
         <!-- Sección principal con dos columnas -->
-        <main class="contenido">
+        <main class="contenido row">
 
             <!-- Columna izquierda con 3 cajas -->
-            <section class="columna-principal">
+            <section class="columna-principal col-xs-12 col-md-8">
                 <article class="caja">
                     <h2>Caja 1</h2>
                     <p>Contenido de la primera caja.</p>
@@ -34,7 +38,7 @@
             </section>
 
             <!-- Barra lateral derecha -->
-            <aside class="barra-lateral">
+            <aside class="barra-lateral col-xs-12 col-md-4">
                 <h2>Barra Lateral</h2>
                 <p>Contenido de la barra lateral.</p>
             </aside>
@@ -48,4 +52,5 @@
 
     </div>
 </body>
+
 </html>
